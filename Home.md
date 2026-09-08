@@ -2,7 +2,18 @@
 
 Operational knowledge for **Hirefolio** — the open engineering-portfolio and job-search-CRM product.
 
-## Pages
+## Delivery
+
+- **[[Roadmap]]** — where the product is going, rail by rail, and the three arcs that define it.
+- **[[Execution Board|Execution-Board]]** — the live snapshot: 22 of 51 items done, what is in flight, what is queued.
+- **[[Costs]]** — delivery cost per item, where the spend actually goes, and the cost discipline in the config.
+
+## Releases
+
+- **[[v1.14.0|Release-v1.14.0]]** — *in progress*: reach — SEO/schema.org, deployment process, Vitest 5, de-branding, discovery features.
+- **[[v1.13.0|Release-v1.13.0]]** — *shipped 2026-09-07*: the CRM half — pipeline, interviews, notifications, transparent translation.
+
+## Operations
 
 - **[[Production Deployment|Production-Deployment]]** — the panel-free SSH deployment runbook for a
   **shared, multi-project** Linux host: the owner cutover checklist (what to prepare before you
