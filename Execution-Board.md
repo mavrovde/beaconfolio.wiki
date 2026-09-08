@@ -1,6 +1,6 @@
 # Execution board
 
-Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09‑08. **26 of 53 items done.** Every item carries its own `Tokens (k)` / `Time (min)` statistics, updated the moment it lands.
+Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09‑08. **25 of 53 items done.** Every item carries its own `Tokens (k)` / `Time (min)` statistics, updated the moment it lands.
 
 ## By rail
 
