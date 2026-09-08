@@ -1,6 +1,6 @@
 # Execution board
 
-Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09‑08. **22 of 51 items done.**
+Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09‑08. **26 of 53 items done.** Every item carries its own `Tokens (k)` / `Time (min)` statistics, updated the moment it lands.
 
 ## By rail
 
@@ -8,11 +8,11 @@ Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09
 |---|---:|---:|---|
 | v1.11.1 | 5 | 5 | ✅ shipped |
 | v1.12.0 | 5 | 5 | ✅ shipped |
-| v1.13 CRM | 10 | 12 | ✅ shipped (#265 roadmap tracker and #70 interview scheduling stay open by design) |
-| v1.14 reach | 2 | 9 | 🚧 active — #310 in progress, #313/#311 in flight, four queued |
+| v1.13 CRM | 10 | 10 | ✅ shipped — #265 (cross-release tracker) and #70 (remaining work) were moved off this rail, which had made a shipped release read as incomplete |
+| v1.14 reach | 5 | 9 | 🚧 active — #252 in progress, three queued |
 | fresh‑server deploy | 1 | 3 | 🔓 owner‑gated (#61, #112) |
-| v1.15 platform | 0 | 9 | ⏳ queued |
-| hygiene | 0 | 7 | ⏳ continuous |
+| v1.15 platform | 0 | 10 | ⏳ queued — now includes #70's public self-service booking |
+| hygiene | 0 | 9 | ⏳ continuous — #316 and #319 added from this cycle |
 | backlog | 0 | 1 | ⏳ upstream‑blocked (#53) |
 
 ## v1.14 detail
@@ -22,8 +22,9 @@ Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09
 | #71 SEO & schema.org | ✅ Done | Validator‑clean structured data; fixed a canonical link that never reached SSR output |
 | #309 Vitest 5 | ✅ Done | Coverage gate made real (was passing at 84 %) |
 | #310 Deploy process | 🚧 In progress | In‑repo half merged; wiki page, rehearsal and cutover are owner‑gated |
-| #313 De‑branding | 🔁 In review | PR #318 — guard hardened after two review rounds |
-| #311 Marketing cover | 🚧 In progress | Social preview + README banner, product‑branded |
+| #313 De‑branding | ✅ Done | PR #318 — guard rewritten twice until it fails closed; 13 branded files caught in the reviewer's positive control |
+| #311 Marketing cover | ✅ Done | PR #320 — deterministic renderer, PNG chunk allowlist, 16-case self-test |
+| #252 AI discoverability | 🚧 In progress | llms.txt, JSON Resume endpoint, AI-crawler policy |
 | #250 Tailored links | ⏳ Todo | `/for/:slug` per‑application view |
 | #252 AI discoverability | ⏳ Todo | llms.txt, JSON Resume endpoint |
 | #249 Engagement analytics | ⏳ Todo | Private admin dashboard |

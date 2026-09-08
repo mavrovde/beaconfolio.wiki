@@ -19,7 +19,11 @@ Delivery cost by work item, 2026‑09‑08. **All figures are session estimates*
 | #248 transparent translation | ~1.4 M | ~6.0 h | Four rounds; each found a distinct defect class |
 | #309 Vitest 5 | ~1.4 M | ~5.7 h | Runner major + a coverage gate that gated nothing |
 | #260 integration/perf tier | ~1.3 M | ~3.3 h | WireMock virtualization, fault injection |
-| #313 de‑branding | ~1.0 M | ~4.2 h | Two rounds; guard rewritten after a bypass was proved |
+| #313 de‑branding | ~0.4 M | ~1.9 h | Three rounds; guard rewritten twice — an include list of "surfaces we guard" fails open |
+
+## Cycle comparison
+
+v1.13.0: 50 verdicts / 16 PRs, mean **3.13** rounds, **0 %** approved round 1. v1.14 so far: 7 reviewed PRs, mean **1.9**, **43 %** round 1 — the prediction (≥20 % / ≤2.8) is being met, and the gates the last retrospective added are the visible reason.
 
 ## Where the money actually goes
 
