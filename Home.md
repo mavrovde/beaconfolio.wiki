@@ -15,6 +15,7 @@ Operational knowledge for **Hirefolio** — the open engineering-portfolio and j
 
 ## Operations
 
+- **[[Repository Images|Repository-Images]]** — the social preview, README banner and site `og:image`: what each one is, the one step only the owner can do, and how to regenerate the artwork for a fork.
 - **[[Production Deployment|Production-Deployment]]** — the panel-free SSH deployment runbook for a
   **shared, multi-project** Linux host: the owner cutover checklist (what to prepare before you
   start), host preparation and hardening, SSH keys and certificates, shared edge routing and port
