@@ -13,7 +13,7 @@ Hirefolio started as one engineer's portfolio and is becoming an **open, forkabl
 | **v1.11.1** | ✅ shipped | Guard hardening, pre‑push gate correctness, plugin curation |
 | **v1.12.0** | ✅ shipped | The general‑portfolio pivot: site config layer, anonymized demo persona, recruiter inbox, integration/perf tier |
 | **v1.13.0** | ✅ [shipped](Release-v1.13.0) | The CRM half: pipeline, interviews, notifications, translation, product‑named database |
-| **v1.14.0** | 🚧 [scope closed](Release-v1.14.0) | Reach: SEO/schema.org, deployment process, Vitest 5, de‑branding, marketing cover, tailored links, AI discoverability, analytics — **7 of 8 merged, one PR from the tag** |
+| **v1.14.0** | ✅ [shipped 2026‑09‑09](Release-v1.14.0) | Reach: SEO/schema.org, deployment process, Vitest 5, de‑branding, marketing cover, tailored links, AI discoverability, analytics |
 | **v1.14.1** | ⏳ next | **Hardening**: the security, tooling and dependency debt this cycle surfaced — 10 items (was the "hygiene" rail; the empty backlog folded in) |
 | **v1.14.2 cutover** | 🔓 owner‑gated | Makes "merge → live" real on the new host (#61, #112) — now a numbered patch release, not an open bucket |
 | **v1.15 platform** | ⏳ queued | Template/product work: theming, i18n, feature flags, candidate‑model abstraction, autopilot, rebrand, toolkit packaging — **plus #264 voice/Whisper**, deferred from v1.14 |

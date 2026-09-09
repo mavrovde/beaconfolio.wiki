@@ -1,6 +1,8 @@
 # Release v1.14.0 — reach: discovery, deployment, tooling
 
-**Status: SCOPE CLOSED** — 7 of 8 rail items merged, one PR (#325) from the tag · target scope = the *v1.14 reach* rail · previous release: [[v1.13.0|Release-v1.13.0]]
+**SHIPPED 2026‑09‑09** · tag `v1.14.0` · merge `a3de0f5` · [release page](https://github.com/mavrovde/hirefolio/releases/tag/v1.14.0)
+
+Pipeline **22/22 green** — build ×4, Docker E2E, WireMock integration tier, publish ×4. Four images public on GHCR, verified by **anonymous HTTP 200** rather than assumed (the #88/#189 trap). Security: **0 open alerts** across CodeQL, Dependabot and secret scanning. · target scope = the *v1.14 reach* rail · previous release: [[v1.13.0|Release-v1.13.0]]
 
 Live state of every item is on the [project board](https://github.com/users/mavrovde/projects/3); this page is the narrative view, refreshed as items land.
 
@@ -31,7 +33,20 @@ Live state of every item is on the [project board](https://github.com/users/mavr
 
 **[v1.14.1 hardening](Execution-Board)** — ten items of security, tooling and dependency debt, most of it surfaced by this cycle's own reviews.
 
-## Cycle telemetry so far
+## Measured against v1.13.0
+
+| | v1.13.0 | v1.14.0 |
+|---|---|---|
+| Mean review rounds | 3.13 | **1.82** |
+| Approved on round 1 | 0 % | **27 %** |
+| Median PR size | 14 files | **20** |
+| Class‑A findings (a documented knob never reaching the container) | 4 blockers | **0** |
+
+Fewer rounds on *larger* changes, and the compose‑env lint that v1.13's retrospective built did its job.
+
+**The clause that failed** — zero merges on a stale approval → **4 of 10**. #320 merged four commits after its only verdict, including a behaviour change and the fixes to that reviewer's own findings; #315 merged **two seconds** before its delta‑confirm; the `v1.14.0` tag itself sits on a commit no approval covered; #321 merged with **zero** verdicts. The gate was not broken — it was routed around. The retrospective converts that into an executable rule: **an APPROVE must be newer than every commit.**
+
+## Cycle telemetry
 
 Nine PRs merged behind independent review: **three approved on round 1 (33 %)**, mean **2.0 rounds** — both v1.14 prediction targets met, against a v1.13.0 baseline of 0 % and 3.13.
 
@@ -40,6 +55,17 @@ What review caught this cycle, each a real defect rather than style: a coverage 
 ## Security
 
 **GO** — zero open alerts at the release SHA across all three sources. One new finding filed: **#316**, the merge gate lacks an `authorAssociation` trust filter (local tooling, not production‑reachable). CI flake gap filed as **#319**.
+
+## What the retrospective built
+
+Four new executable gates, not four paragraphs of advice:
+
+1. **`check_migration_heads.sh`** — one Alembic head on the working tree **unioned with `origin/main`**. #323 and #325 were each single‑head *alone* and forked only in the merge, where `alembic upgrade head` — run at every container start — refuses. The production backend would not have booted, and neither PR's own drift guard could see it.
+2. **`pre-merge-gate` check 1b** — an APPROVE must be newer than every commit.
+3. **`run_reason()`** in the gate's self‑test — kills a flaky mutation deterministically: two deny paths shared one budget, so the test could not tell which fired.
+4. **`guard-stack-resources.sh`** — a free‑disk floor and one compose project per machine. Parallel agents each booted a full stack, drove the disk to zero and crashed the daemon; recovery commands are never blocked.
+
+Plus one deletion — the `frontend-design` plugin, unused across two releases.
 
 ## Deployment status
 

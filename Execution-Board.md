@@ -1,6 +1,6 @@
 # Execution board
 
-Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09‑09. **27 of 53 items done — every item now sits on a release rail; nothing is unbucketed.** Every item carries its own `Tokens (k)` / `Time (min)` statistics, updated the moment it lands.
+Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09‑09 — **v1.14.0 shipped**. **27 of 53 items done — every item now sits on a release rail; nothing is unbucketed.** Every item carries its own `Tokens (k)` / `Time (min)` statistics, updated the moment it lands.
 
 ## By rail
 
@@ -9,7 +9,7 @@ Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09
 | v1.11.1 | 5 | 5 | ✅ shipped |
 | v1.12.0 | 5 | 5 | ✅ shipped |
 | v1.13 CRM | 10 | 10 | ✅ shipped — #265 (cross-release tracker) and #70 (remaining work) were moved off this rail, which had made a shipped release read as incomplete |
-| v1.14 reach | 7 | 8 | 🚧 **scope closed** — one PR (#325) from the tag; #264 deferred to v1.15 |
+| **v1.14.0 reach** | 8 | 8 | ✅ **SHIPPED 2026‑09‑09** — tag `v1.14.0`, 22/22 pipeline green; #264 deferred to v1.15 |
 | **v1.14.2 cutover** | 1 | 3 | 🔓 owner‑gated (#61, #112) — the patch release that makes merge→live real |
 | v1.15 platform | 0 | 12 | ⏳ queued — #70 public self-service booking, #264 voice/Whisper, #265 roadmap tracker |
 | **v1.14.1 hardening** | 0 | 10 | ⏳ **next release** — was "hygiene"; absorbed the backlog |
@@ -25,7 +25,7 @@ Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09
 | #311 Marketing cover | ✅ Done | PR #320 — deterministic renderer, PNG chunk allowlist, 16-case self-test |
 | #252 AI discoverability | ✅ Done | PR #322 — llms.txt, JSON Resume, crawler policy; a CodeQL-HIGH escape hole and a security test that passed with the control deleted were caught in review |
 | #250 Tailored links | ✅ Done | PR #323 — `/for/:slug`; review caught an expiry off-by-one that silently minted dead links (test-locked) and an unauthenticated unlimited write |
-| #249 Engagement analytics | 🔁 In review | PR #325 — round 1 caught an Alembic head fork that would have stopped the production container booting |
+| #249 Engagement analytics | ✅ Done | PR #325 — review caught an Alembic head fork that would have stopped the production container booting, and pool starvation under load (#326) |
 | #264 Voice channel | ➡️ v1.15 | Deferred by owner decision; nothing blocked or reduced in scope |
 
 
