@@ -10,7 +10,7 @@ Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09
 | v1.12.0 | 5 | 5 | ✅ shipped |
 | v1.13 CRM | 10 | 10 | ✅ shipped — #265 (cross-release tracker) and #70 (remaining work) were moved off this rail, which had made a shipped release read as incomplete |
 | v1.14 reach | 7 | 8 | 🚧 **scope closed** — one PR (#325) from the tag; #264 deferred to v1.15 |
-| fresh‑server deploy | 1 | 3 | 🔓 owner‑gated (#61, #112) |
+| **v1.14.2 cutover** | 1 | 3 | 🔓 owner‑gated (#61, #112) — the patch release that makes merge→live real |
 | v1.15 platform | 0 | 12 | ⏳ queued — #70 public self-service booking, #264 voice/Whisper, #265 roadmap tracker |
 | **v1.14.1 hardening** | 0 | 10 | ⏳ **next release** — was "hygiene"; absorbed the backlog |
 
