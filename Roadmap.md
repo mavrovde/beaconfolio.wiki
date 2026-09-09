@@ -1,6 +1,6 @@
 # Roadmap
 
-Live state: the [project board](https://github.com/users/mavrovde/projects/3) (Project 3). This page is the thematic view; the board is the source of truth for status.
+Live state: the [project board](https://github.com/users/mavrovde/projects/3) (Project 3). This page is the thematic view; the board is the source of truth for status. **Every one of the 53 tracked items sits on a release rail** — there is no unbucketed backlog.
 
 ## Where the product is going
 
