@@ -1,6 +1,6 @@
 # Delivery KPIs
 
-Release-over-release measurements for **Hirefolio**, mirrored from `docs/retrospectives/README.md`. Every number here is produced by an **executable convention** — anyone can re-derive it from the repository, and the caveats travel with the figures rather than being dropped for a cleaner table.
+Release-over-release measurements for **Beaconfolio**, mirrored from `docs/retrospectives/README.md`. Every number here is produced by an **executable convention** — anyone can re-derive it from the repository, and the caveats travel with the figures rather than being dropped for a cleaner table.
 
 ---
 

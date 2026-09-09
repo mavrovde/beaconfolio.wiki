@@ -1,8 +1,8 @@
 # Release v1.13.0 — the CRM half of the product
 
-**Shipped 2026‑09‑07** · tag `v1.13.0` · merge `28627ec` · [release page](https://github.com/mavrovde/hirefolio/releases/tag/v1.13.0) · [retrospective](https://github.com/mavrovde/hirefolio/blob/main/docs/retrospectives/v1.13.0.md)
+**Shipped 2026‑09‑07** · tag `v1.13.0` · merge `28627ec` · [release page](https://github.com/mavrovde/beaconfolio/releases/tag/v1.13.0) · [retrospective](https://github.com/mavrovde/beaconfolio/blob/main/docs/retrospectives/v1.13.0.md)
 
-Pipeline: **22/22 jobs green** (Docker E2E + WireMock integration tier included). Four images published (`hirefolio-{backend,frontend,admin-frontend,proxy}:1.13.0`). Security: **GO** — zero open alerts across CodeQL, Dependabot and secret scanning.
+Pipeline: **22/22 jobs green** (Docker E2E + WireMock integration tier included). Four images published (`beaconfolio-{backend,frontend,admin-frontend,proxy}:1.13.0`). Security: **GO** — zero open alerts across CodeQL, Dependabot and secret scanning.
 
 ## What shipped
 
@@ -13,7 +13,7 @@ Pipeline: **22/22 jobs green** (Docker E2E + WireMock integration tier included)
 | **#262** | Bundled email: Mailpit in the dev and integration stacks, one SMTP transport, opt‑in prod relay |
 | **#263** | Pluggable notification channels — Telegram first, provider‑agnostic webhook, WhatsApp documented‑deferred |
 | **#248** | Transparent translation of recruiter messages — local Ollama by default, Gemini when configured; the original is never mutated |
-| **#288** | Database default renamed to the product (`mavrov` → `hirefolio`) — **breaking for pre‑existing volumes**, which must pin `POSTGRES_DB=mavrov` |
+| **#288** | Database default renamed to the product (`mavrov` → `beaconfolio`) — **breaking for pre‑existing volumes**, which must pin `POSTGRES_DB=mavrov` |
 | **#276–#279** | Pipeline correctness: zoneless CD lint widened to the admin app, idempotent promote, origin‑preserving source, double‑submit guard |
 
 ## Numbers

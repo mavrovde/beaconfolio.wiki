@@ -1,6 +1,6 @@
-# Hirefolio Wiki
+# Beaconfolio Wiki
 
-Operational knowledge for **Hirefolio** — the open engineering-portfolio and job-search-CRM product.
+Operational knowledge for **Beaconfolio** — the open engineering-portfolio and job-search-CRM product.
 
 ## Delivery
 

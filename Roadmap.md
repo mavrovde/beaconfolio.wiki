@@ -4,7 +4,7 @@ Live state: the [project board](https://github.com/users/mavrovde/projects/3) (P
 
 ## Where the product is going
 
-Hirefolio started as one engineer's portfolio and is becoming an **open, forkable engineering‑portfolio + job‑search CRM**: a public site that recruiters find, an admin side that runs the search, and local‑AI features that cost nothing to operate.
+Beaconfolio started as one engineer's portfolio and is becoming an **open, forkable engineering‑portfolio + job‑search CRM**: a public site that recruiters find, an admin side that runs the search, and local‑AI features that cost nothing to operate.
 
 ## Release rails
 
