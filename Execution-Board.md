@@ -1,6 +1,6 @@
 # Execution board
 
-Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09‑08. **25 of 53 items done.** Every item carries its own `Tokens (k)` / `Time (min)` statistics, updated the moment it lands.
+Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09‑09. **27 of 53 items done.** Every item carries its own `Tokens (k)` / `Time (min)` statistics, updated the moment it lands.
 
 ## By rail
 
@@ -9,11 +9,10 @@ Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09
 | v1.11.1 | 5 | 5 | ✅ shipped |
 | v1.12.0 | 5 | 5 | ✅ shipped |
 | v1.13 CRM | 10 | 10 | ✅ shipped — #265 (cross-release tracker) and #70 (remaining work) were moved off this rail, which had made a shipped release read as incomplete |
-| v1.14 reach | 5 | 9 | 🚧 active — #252 in progress, three queued |
+| v1.14 reach | 7 | 8 | 🚧 **scope closed** — one PR (#325) from the tag; #264 deferred to v1.15 |
 | fresh‑server deploy | 1 | 3 | 🔓 owner‑gated (#61, #112) |
-| v1.15 platform | 0 | 10 | ⏳ queued — now includes #70's public self-service booking |
-| hygiene | 0 | 9 | ⏳ continuous — #316 and #319 added from this cycle |
-| backlog | 0 | 1 | ⏳ upstream‑blocked (#53) |
+| v1.15 platform | 0 | 11 | ⏳ queued — #70 public self-service booking, #264 voice/Whisper |
+| **v1.14.1 hardening** | 0 | 10 | ⏳ **next release** — was "hygiene"; absorbed the backlog |
 
 ## v1.14 detail
 
@@ -24,15 +23,21 @@ Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09
 | #310 Deploy process | 🚧 In progress | In‑repo half merged; wiki page, rehearsal and cutover are owner‑gated |
 | #313 De‑branding | ✅ Done | PR #318 — guard rewritten twice until it fails closed; 13 branded files caught in the reviewer's positive control |
 | #311 Marketing cover | ✅ Done | PR #320 — deterministic renderer, PNG chunk allowlist, 16-case self-test |
-| #252 AI discoverability | 🚧 In progress | llms.txt, JSON Resume endpoint, AI-crawler policy |
-| #250 Tailored links | ⏳ Todo | `/for/:slug` per‑application view |
-| #252 AI discoverability | ⏳ Todo | llms.txt, JSON Resume endpoint |
-| #249 Engagement analytics | ⏳ Todo | Private admin dashboard |
-| #264 Voice channel | ⏳ Todo | Browser voice → local Whisper → inbox |
+| #252 AI discoverability | ✅ Done | PR #322 — llms.txt, JSON Resume, crawler policy; a CodeQL-HIGH escape hole and a security test that passed with the control deleted were caught in review |
+| #250 Tailored links | ✅ Done | PR #323 — `/for/:slug`; review caught an expiry off-by-one that silently minted dead links (test-locked) and an unauthenticated unlimited write |
+| #249 Engagement analytics | 🔁 In review | PR #325 — round 1 caught an Alembic head fork that would have stopped the production container booting |
+| #264 Voice channel | ➡️ v1.15 | Deferred by owner decision; nothing blocked or reduced in scope |
 
-## Open security and tooling items
 
-**#316** merge gate lacks an `authorAssociation` filter · **#319** CI has no retry for the Vitest teardown race · **#273** rate limiter trusts the first `X-Forwarded-For` hop · **#179** secret‑scanning non‑provider patterns (owner UI toggle) · **#253** guard‑destructive bypasses.
+## v1.14.1 hardening — the next release
+
+Ten items, every one of them debt this cycle surfaced or touched:
+
+| Theme | Items |
+|---|---|
+| Security | **#316** merge gate lacks an `authorAssociation` filter · **#273** rate limiter trusts the first `X-Forwarded-For` hop · **#253** guard‑destructive bypasses · **#179** secret‑scanning toggles (owner UI action) |
+| Tooling reliability | **#319** CI has no retry for the Vitest teardown race · **#280** freshness self‑test · **#246** AI‑config drift check · **#234** angular‑eslint adoption |
+| Content / dependencies | **#27** German translation · **#53** python 3.14 base image (**upstream‑blocked**: no `lxml` wheel) |
 
 ## Conventions
 

@@ -1,6 +1,6 @@
 # Release v1.14.0 — reach: discovery, deployment, tooling
 
-**Status: IN PROGRESS** — 5 of 9 rail items done (not yet tagged) · target scope = the *v1.14 reach* rail · previous release: [[v1.13.0|Release-v1.13.0]]
+**Status: SCOPE CLOSED** — 7 of 8 rail items merged, one PR (#325) from the tag · target scope = the *v1.14 reach* rail · previous release: [[v1.13.0|Release-v1.13.0]]
 
 Live state of every item is on the [project board](https://github.com/users/mavrovde/projects/3); this page is the narrative view, refreshed as items land.
 
@@ -16,17 +16,24 @@ Live state of every item is on the [project board](https://github.com/users/mavr
 | **#313** | #318 | De‑branding to product voice (owner directive). 37 → 9 remaining domain references, all sanctioned. Its guard was proven bypassable **twice** — first a bare "canonical" anywhere on a line exempted it, then a hand‑maintained include list failed **open** for five real files — before the scope model was inverted: everything tracked minus named exclusions. The reviewer branded 13 files, three at paths invented on the spot; all 13 caught. |
 | **#311** | #320 | Product‑branded cover artwork: social preview, README banner, site `og:image`, and a **deterministic** renderer with a rebrand path, a PNG chunk allowlist, a SHA‑pinned font and a 16‑case self‑test. See [[Repository Images|Repository-Images]] for setup. |
 
-## In progress
+| **#252** | #322 | AI‑agent discoverability: `llms.txt`, a JSON Resume endpoint and an explicit crawler policy. Review caught a CodeQL‑HIGH markdown‑escape hole reachable from post titles, and a security test that passed with the PII control **deleted**. |
+| **#250** | #323 | Tailored application links `/for/:slug` with a CV variant, `noindex`, and visit counting. Review caught an **expiry off‑by‑one that silently minted already‑dead links** — and it was *test‑locked*, so the suite defended it — plus an unauthenticated unlimited write on a public path. |
 
-- **#252** — AI‑agent discoverability: llms.txt, JSON Resume endpoint, explicit AI‑crawler policy.
+## In review
 
-## Queued
+- **#249 → PR #325** — engagement analytics dashboard. Round 1 caught an **Alembic head fork**: #325 and #323 chained onto the same parent, so the second to merge would fork the graph, and since the container runs `alembic upgrade head` at every start the production backend would not boot. #323 merged first; #325 re‑chains onto it.
 
-**#250** tailored application links (`/for/:slug`) · **#249** engagement analytics dashboard · **#264** voice channel with local Whisper transcription.
+## Deferred
+
+- **#264** voice channel with local Whisper transcription → **v1.15**, by owner decision (2026‑09‑09). Nothing blocked or reduced in scope; it ships as a v1.15 headline rather than a late v1.14 addition.
+
+## After this release
+
+**[v1.14.1 hardening](Execution-Board)** — ten items of security, tooling and dependency debt, most of it surfaced by this cycle's own reviews.
 
 ## Cycle telemetry so far
 
-Seven reviewed PRs behind independent review: **three approved on round 1 (43 %)**, mean **1.9 rounds** — both v1.14 prediction targets met, against a v1.13.0 baseline of 0 % and 3.13.
+Nine PRs merged behind independent review: **three approved on round 1 (33 %)**, mean **2.0 rounds** — both v1.14 prediction targets met, against a v1.13.0 baseline of 0 % and 3.13.
 
 What review caught this cycle, each a real defect rather than style: a coverage gate that measurably passed at 84 %; a memory ceiling that never bound the service it existed for; a canonical link invisible to every crawler; a de‑brand guard that let a straight revert through because the row contained the word "canonical"; and an SSR fetch with no timeout that hung `/sitemap.xml` for 45 s+ against a stalled backend (now 5 s with a graceful fallback).
 

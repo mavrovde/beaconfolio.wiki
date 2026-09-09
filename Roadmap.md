@@ -13,16 +13,21 @@ Hirefolio started as one engineer's portfolio and is becoming an **open, forkabl
 | **v1.11.1** | ✅ shipped | Guard hardening, pre‑push gate correctness, plugin curation |
 | **v1.12.0** | ✅ shipped | The general‑portfolio pivot: site config layer, anonymized demo persona, recruiter inbox, integration/perf tier |
 | **v1.13.0** | ✅ [shipped](Release-v1.13.0) | The CRM half: pipeline, interviews, notifications, translation, product‑named database |
-| **v1.14.0** | 🚧 [in progress](Release-v1.14.0) | Reach: SEO/schema.org, deployment process, Vitest 5, de‑branding, marketing cover, tailored links, AI discoverability, analytics, voice |
+| **v1.14.0** | 🚧 [scope closed](Release-v1.14.0) | Reach: SEO/schema.org, deployment process, Vitest 5, de‑branding, marketing cover, tailored links, AI discoverability, analytics — **7 of 8 merged, one PR from the tag** |
+| **v1.14.1** | ⏳ next | **Hardening**: the security, tooling and dependency debt this cycle surfaced — 10 items (was the "hygiene" rail; the empty backlog folded in) |
 | **fresh‑server deploy** | 🔓 owner‑gated | The cutover that makes "merge → live" real (#61, #112) |
-| **v1.15 platform** | ⏳ queued | Template/product work: theming, i18n, feature flags, candidate‑model abstraction, autopilot, rebrand, toolkit packaging |
-| **hygiene** | ⏳ continuous | Security and tooling debt paid down alongside features |
+| **v1.15 platform** | ⏳ queued | Template/product work: theming, i18n, feature flags, candidate‑model abstraction, autopilot, rebrand, toolkit packaging — **plus #264 voice/Whisper**, deferred from v1.14 |
+| **v1.14.1 hardening** | ⏳ next | Replaces the old open-ended "hygiene" bucket: debt now has a release date instead of a holding pen |
 
 ## The three arcs that define the product
 
 1. **From personal site to product** — #66 anonymized the content, #288 renamed the database, #313 de‑brands the docs, #88 will settle the brand. Each step removes something a forker would otherwise inherit.
 2. **From published to live** — the pipeline publishes images today; the rollout job exists and is health‑gated but stays inert until the `DEPLOY_*` secrets land. [[Production Deployment|Production-Deployment]] is the runbook for closing that gap on a shared multi‑project host.
 3. **From portfolio to job‑search system** — the inbox, pipeline, interviews and notifications shipped in v1.13.0; discovery (SEO, AI‑agent readability, tailored application links) is v1.14's theme; autopilot is v1.15's.
+
+## Why debt gets a release, not a bucket
+
+The old **hygiene** rail was open-ended: work landed there and stayed. It is now **v1.14.1 hardening** — a numbered patch release with ten items, so each one either ships or is explicitly reported as slipped. The empty **backlog** rail was folded into it for the same reason: #53 is genuinely upstream-blocked (no `lxml` wheel for python 3.14), and a rail records that at assembly time, whereas a backlog hides it.
 
 ## Working rules that shape the plan
 
