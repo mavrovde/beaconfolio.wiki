@@ -1,44 +1,26 @@
 # Roadmap
 
-Live state: the [project board](https://github.com/users/mavrovde/projects/3) (Project 3). This page is the thematic view; the board is the source of truth for status. **Every one of the 53 tracked items sits on a release rail** — there is no unbucketed backlog.
+Live state: the [project board](https://github.com/users/mavrovde/projects/3). This page is the thematic view; the board is the source of truth. **All 79 tracked items sit on a release rail** (11 rails). Reserved empty milestone: *Mobile devices integration*.
 
-## Where the product is going
+## Status: LIVE 🟢
+**beaconfolio.com serves v1.14.0** (cutover 2026-09-10): hardened host (key-only SSH, ufw, fail2ban), multi-tenant Caddy edge, Let's Encrypt, merge→live pipeline proven end-to-end, Live Freshness green. Owner profile + 25 posts replicated from LinkedIn same day.
 
-Beaconfolio started as one engineer's portfolio and is becoming an **open, forkable engineering‑portfolio + job‑search CRM**: a public site that recruiters find, an admin side that runs the search, and local‑AI features that cost nothing to operate.
-
-## Release rails
-
-| Rail | State | Content |
+## Shipped rails (28/28)
+| Release | Shipped | Theme |
 |---|---|---|
-| **v1.11.1** | ✅ shipped | Guard hardening, pre‑push gate correctness, plugin curation |
-| **v1.12.0** | ✅ shipped | The general‑portfolio pivot: site config layer, anonymized demo persona, recruiter inbox, integration/perf tier |
-| **v1.13.0** | ✅ [shipped](Release-v1.13.0) | The CRM half: pipeline, interviews, notifications, translation, product‑named database |
-| **v1.14.0** | ✅ [shipped 2026‑09‑09](Release-v1.14.0) | Reach: SEO/schema.org, deployment process, Vitest 5, de‑branding, marketing cover, tailored links, AI discoverability, analytics |
-| **v1.14.1** | ⏳ next | **Hardening**: the security, tooling and dependency debt this cycle surfaced — 10 items (was the "hygiene" rail; the empty backlog folded in) |
-| **v1.14.2 cutover** | 🔓 owner‑gated | Makes "merge → live" real on the new host (#61, #112) — now a numbered patch release, not an open bucket |
-| **v1.15 platform** | ⏳ queued | Template/product work: theming, i18n, feature flags, candidate‑model abstraction, autopilot, rebrand, toolkit packaging — **plus #264 voice/Whisper**, deferred from v1.14 |
-| **v1.14.1 hardening** | ⏳ next | Replaces the old open-ended "hygiene" bucket: debt now has a release date instead of a holding pen |
+| v1.11.1 | 2026-09-05 | PR quality gates, guard hardening, AI-config toolkit |
+| v1.12.0 | 2026-09-06 | the general-portfolio pivot (demo persona, site config) |
+| v1.13.0 | 2026-09-07 | job-search CRM: pipeline board, translations, notifications |
+| v1.14.0 | 2026-09-09 | reach: SEO/schema.org, analytics, tailored links, AI discoverability, Vitest 5 |
 
-## The three arcs that define the product
+## Upcoming rails
+| Release | Done | Theme |
+|---|---|---|
+| v1.14.1 | 1/10 | hardening: security/tooling debt (#316 #273 #326 #324 …) |
+| v1.14.2 | 2/13 | cutover close-out: runbook ACs, edge-as-code #338, session-experience fixes #333–#337, hook cwd-misfire #353 |
+| v1.15 | 1/14 | platform: feature flags, i18n, provider abstraction, ADMIN_USERNAME #332 |
+| v1.15.1 | 0/2 | themes #339 (5 admin-picked presets) + Google Analytics reports in admin #340 |
+| v1.16.0 | 0/12 | **Social integration**: research gate #349 → OAuth framework #341 (with per-network scheduled auto-sync) → providers: LinkedIn #342, GitHub #343, GitLab #344, XING #345, Facebook #346, X #347, Monster #348, Google #350, Apple #351 |
+| v1.17.0 | 0/1 | **AI providers integration**: pluggable LLM layer #352 — OpenAI, Anthropic, xAI/Grok beside Gemini + Ollama |
 
-1. **From personal site to product** — #66 anonymized the content, #288 renamed the database, #313 de‑brands the docs, #88 will settle the brand. Each step removes something a forker would otherwise inherit.
-2. **From published to live** — the pipeline publishes images today; the rollout job exists and is health‑gated but stays inert until the `DEPLOY_*` secrets land. [[Production Deployment|Production-Deployment]] is the runbook for closing that gap on a shared multi‑project host.
-3. **From portfolio to job‑search system** — the inbox, pipeline, interviews and notifications shipped in v1.13.0; discovery (SEO, AI‑agent readability, tailored application links) is v1.14's theme; autopilot is v1.15's.
-
-## The release sequence after v1.14.0
-
-Three numbered releases replace what used to be open-ended buckets:
-
-1. **v1.14.0** — the reach features (scope closed, one PR from the tag).
-2. **v1.14.1 hardening** — ten items of security, tooling and dependency debt, most of it surfaced by this cycle's own reviews.
-3. **v1.14.2 cutover** — the sequence that makes `merge → live` real: host + TLS per the [Production Deployment](Production-Deployment) runbook, then the three `DEPLOY_*` secrets, then the health-gated rollout takes over.
-
-## Why debt gets a release, not a bucket
-
-The old **hygiene** rail was open-ended: work landed there and stayed. It is now **v1.14.1 hardening** — a numbered patch release with ten items, so each one either ships or is explicitly reported as slipped. The empty **backlog** rail was folded into it for the same reason: #53 is genuinely upstream-blocked (no `lxml` wheel for python 3.14), and a rail records that at assembly time, whereas a backlog hides it.
-
-## Working rules that shape the plan
-
-- Every issue carries a milestone, a priority and at least one area label — no orphans.
-- Every PR needs an independent review verdict before merge; hotfixes are expedited, never exempted.
-- A release is finished when its retrospective is written and its lessons are enforced by gates, not when the tag is pushed.
+Recorded effort across the shipped work: **26.6M tokens · 98.1h** (per-item statistics on the board).

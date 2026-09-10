@@ -1,6 +1,6 @@
 # Execution board
 
-Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09‑09 — **v1.14.0 shipped**. **27 of 53 items done — every item now sits on a release rail; nothing is unbucketed.** Every item carries its own `Tokens (k)` / `Time (min)` statistics, updated the moment it lands.
+Snapshot of [Project 3](https://github.com/users/mavrovde/projects/3), 2026‑09‑10 — **LIVE at beaconfolio.com (v1.14.0)**, cutover complete, merge→live proven. **32 of 79 items done — every item on one of 11 release rails.** Statistics recorded per item: 26.6M tokens · 98.1h total.
 
 ## By rail
 

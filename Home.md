@@ -1,6 +1,6 @@
 # Beaconfolio Wiki
 
-Operational knowledge for **Beaconfolio** — the open engineering-portfolio and job-search-CRM product.
+Operational knowledge for **Beaconfolio** — the open engineering-portfolio and job-search-CRM product — **LIVE at [beaconfolio.com](https://beaconfolio.com)** since 2026-09-10 (v1.14.0, auto-deploying pipeline).
 
 ## Delivery
 
